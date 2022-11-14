@@ -4,7 +4,7 @@ Welcome to the thesis-docs wiki!
 * You can either go to the link in the next list item or pull all the submodules using: `git submodule update --init --recursive`
 * Build patched kernel via this resource: https://github.com/remusmp/rpi-rt-kernel
 > 1. Clone RT linux repo
-> 1. cd into repo and run make
+> 1. cd into repo and run make, compiling the kernel can take some time, anywhere between a few minutes and a few hours
 > 1. burn image onto SD card using RPI imager: https://www.raspberrypi.com/software/
 > 1. Confirm correct image by SSHing onto pi and run `uname -a` and confirm that PREEMPT_RT is present (sometimes this doesn't show up)
 ## ERT_LINUX for matlab target
