@@ -7,6 +7,7 @@ Welcome to the thesis-docs wiki!
 > 1. cd into repo and run make, compiling the kernel can take some time, anywhere between a few minutes and a few hours
 > 1. burn image onto SD card using RPI imager: https://www.raspberrypi.com/software/
 > 1. Confirm correct image by SSHing onto pi and run `uname -a` and confirm that PREEMPT_RT is present (sometimes this doesn't show up)
+> 1. SSH onto the pi and run: `sudo apt update` and `sudo apt install rt-tests`
 ## ERT_LINUX for matlab target
 * After patching kernel, go to: https://github.com/CTU-IIG/ert_linux
 > 1. Clone the ERT linux target
