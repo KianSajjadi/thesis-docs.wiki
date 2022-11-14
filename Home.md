@@ -14,3 +14,6 @@ Welcome to the thesis-docs wiki!
 > 1. Use the ert_linux.tlc as the system target file
 > 1. Use the cross compile target: `make_rtw CC=aarch64-linux-gnu-`, this is to compile the code for the rpi4
 > 1. For more information: https://lintarget.sourceforge.net/, https://rtime.ciirc.cvut.cz/~sojka/blog/on-generating-linux-applications-from-simulink/
+* Once you have your compiled binary, SCP it to the pi or copy it onto the SD card
+> 1. Run your simulink model and use: sudo cyclictest --histogram=US
+> 1. This will show the avg/min/max latencies the pi is experiencing in microseconds
